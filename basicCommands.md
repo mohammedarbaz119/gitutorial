@@ -91,4 +91,4 @@ Example :
 git swtich -c b1
 ```
 
-the -c is used to create the branch if its not made and swtich to it from the current branch we were in 
+the -c is used to create the branch if its not made and swtich to it from the current branch we were in
