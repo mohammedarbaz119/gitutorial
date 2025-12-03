@@ -4,6 +4,9 @@
 
 ### Git tracks project using special hidden folder in tthe projects directory called .git which contains all the history,commmits and versions of files of the current project
 
+### Git tracks history into commits and branches are just pointers to these commits so one branch may ppoint to one commit and anohter branch maybe point to first branch's previous commit like a parent child realtionship so history is like in form of a tree like structure
+
+
 ## git commands 
 
 ``` bash
@@ -39,5 +42,53 @@ lets say you want to track a project from now on git init makes a .git folder in
 ### git status 
 
 git status is used to check the current status of the working directory and staging area
+here is a output of git status showing the untracked files which be put in the the staging area
+
+## Staging area is a area where tracked files are kept waiting to be included in the history of the project via a commmit
+
+### git add
+
+git add is used to add the untracked / modified files into the staging area
+
+### git commit 
+
+git commit is used to commit/save the chnages from the staging area to the git project repository
+
+syntax for commit command is 
+
+```bash
+git commit -m"write your message here"
+```
+
+commit messages should have a meaning like for example what si the commit doing like adding a new feature the project 
 
 
+### git log 
+git log shows the commit history of a repository, it shows for every commit its hash,it message,its author 
+
+
+### git clone
+
+git clone is used to copy a remote repository into our local git machine
+
+## before pushing or pulling from remote a repo you need a link to the remote repo and you can do that using *git remote* command
+
+### git push
+
+git push is used to push our local repository changes to a remote repository
+
+
+### git pull 
+
+git pull is used to pull the remote repo chnages into our local repository changes 
+
+
+### git switch 
+git switch is used to switch to different branches in a git repository 
+Example :
+
+```bash
+git swtich -c b1
+```
+
+the -c is used to create the branch if its not made and swtich to it from the current branch we were in 
