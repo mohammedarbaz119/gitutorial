@@ -91,4 +91,9 @@ Example :
 git swtich -c b1
 ```
 
-the -c is used to create the branch if its not made and swtich to it from the current branch we were in 
+the -c is used to create the branch if its not made and swtich to it from the current branch we were in
+
+
+### git merge 
+
+git merge is used to merge changes from the source branch in to the target branch which is the branch in which we are currenlty in 
